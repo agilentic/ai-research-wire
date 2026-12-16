@@ -1,14 +1,14 @@
 ---
 title: "AI News Wire — 2026-12-16"
-description: "Automated AI news brief from Google DeepMind Blog, Hugging Face Blog, OpenAI News, arXiv cs.AI. Newest source item: 2026-12-16."
+description: "Automated AI news brief from Hugging Face Blog, OpenAI News, arXiv cs.AI. Newest source item: 2026-12-16."
 date: "2026-12-16"
-tags: [ai-news, research-wire, arxiv, deepmind, frontier-models, mlops, open-source, openai, research]
+tags: [ai-news, research-wire, arxiv, frontier-models, mlops, open-source, openai, research]
 category: "AI News Briefs"
 status: "brief"
 author: "Agilentic News Bot"
 ---
 
-This automated brief was generated at **2026-12-16 15:55 UTC** from public RSS/Atom feeds. It is a link digest, not an endorsement.
+This automated brief was generated at **2026-12-16 23:24 UTC** from public RSS/Atom feeds. It is a link digest, not an endorsement.
 
 ## Top links
 
@@ -44,11 +44,13 @@ solvers. These approaches typically use a large language model (LLM) to translat
 - **Feed summary:** Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation
 into phone calls, breaking language barriers and accelerating innovation.
 
-### 7. [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release)
-- **Source:** Hugging Face Blog · **Published:** 2026-12-16
+### 7. [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)
+- **Source:** OpenAI News · **Published:** 2026-12-16
+- **Feed summary:** Brex is testing Daybreak in application security. Its Head of Trust shares what engineers
+learned about prioritizing alerts during early reviews.
 
-### 8. [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
-- **Source:** Google DeepMind Blog · **Published:** 2026-12-15
+### 8. [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release)
+- **Source:** Hugging Face Blog · **Published:** 2026-12-16
 
 ### 9. [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
 - **Source:** Hugging Face Blog · **Published:** 2026-12-15
@@ -63,11 +65,12 @@ vulnerability. Some flaws may be more reliably exploitable than previously thoug
 - **Feed summary:** Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for
 human judgement, even with superintelligent AI.
 
-### 12. [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
-- **Source:** Google DeepMind Blog · **Published:** 2026-12-15
+### 12. [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
+- **Source:** Hugging Face Blog · **Published:** 2026-12-15
 
 ## Feed warnings
 
+- Google DeepMind Blog: not well-formed (invalid token): line 1, column 0
 - VentureBeat AI: HTTP Error 429: Too Many Requests
 
 ## Automation note
